@@ -1,0 +1,15 @@
+*.exe
+__pycache__/
+*.pyc
+build/
+dist/
+*.spec
+backup/
+*.zip
+*.cfg
+*.url
+AutoLunpan/
+AutoPlay/
+Ticker/
+jiting/
+foreverrise/
