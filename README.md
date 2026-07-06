@@ -51,7 +51,7 @@ python src/keyflow.py
 
 ### From Executable
 
-Download the latest `.exe` from [Releases](https://github.com/YOUR_USERNAME/keyflow/releases), right-click → **Run as Administrator**.
+Download the latest `.exe` from [Releases](https://github.com/crazyman818/keyflow/releases), right-click → **Run as Administrator**.
 
 ## Controls
 
@@ -105,7 +105,7 @@ The `.exe` will be in `dist/KeyFlow.exe`.
 
 ## Author
 
-**CrazyMan** — [GitHub](https://github.com/YOUR_USERNAME)
+**CrazyMan** — [GitHub](https://github.com/crazyman818)
 
 ---
 
